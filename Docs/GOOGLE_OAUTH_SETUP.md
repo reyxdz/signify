@@ -1,6 +1,6 @@
 # Google OAuth Setup Guide for Signify
 
-This guide will help you set up Google Sign-In functionality for the Signify application.
+A guide that will help you set up Google Sign-In functionality for the Signify application.
 
 ## Prerequisites
 
