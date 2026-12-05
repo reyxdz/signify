@@ -5,7 +5,7 @@ pages, and email a link. The recipient opens that link and signs there.
 
 ---
 
-## What you can do
+## Here's what you can do
 
 - **Sign in** with an email and password, or with Google.
 - **Save a signature** by drawing one, or by choosing a premade signature
