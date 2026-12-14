@@ -21,7 +21,7 @@ The API uses JWT (JSON Web Token) for authentication. Tokens are issued upon suc
 ### 1. Health Check
 **Endpoint:** `GET /`
 
-**Description:** Verify that the backend server is running and operational.
+**Description:** Always verify that the backend server is running and operational.
 
 **Response:**
 ```
